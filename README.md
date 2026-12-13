@@ -35,3 +35,6 @@ jupyter notebook Netflix_EDA_Synent_Internship.ipynb
 
 ## Limitations
 Data ends September 2021; director and country have missing values; country and genre counts are mentions (titles can list several); there is no viewership data.
+
+## Deploy_Link
+https://synent-task3-netflixeda-chandika-d3hp9bqjw2tzx2veydy7qr.streamlit.app/
